@@ -1,0 +1,255 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food & Takeaway Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="top-bar">
+    <span>Get free delivery on orders over $25 · </span>
+    <a href="#menu">Order Now</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand-logo">
+        <span class="logo-mark">❖</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#menu">Order</a>
+        <a href="#about">Company</a>
+        <a href="#faq">FAQ</a>
+        <a href="#call-store">Contact</a>
+      </nav>
+
+      <button type="button" class="cart-btn" id="cartBtn" aria-label="Cart">
+        <span>🛍️</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 1-QISM: HERO -->
+  <section class="hero-section">
+    <div class="container grid-2">
+      <div class="hero-text">
+        <h1>Beautiful food &amp; takeaway, <span>delivered</span> to your door.</h1>
+        <p>Freshly prepared meals made with care and delivered fast straight to your home or office whenever you are hungry.</p>
+        <a href="#menu" class="btn-teal">Order Delivery</a>
+
+        <div class="rating-box">
+          <div class="rating-brand">★ Trustpilot</div>
+          <div class="rating-score"><span>4.8 out of 5</span> based on 2,000+ reviews</div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="dots-pattern"></div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=650&q=80" alt="Burger and fries" class="hero-main-img">
+        <div class="phone-overlay">
+          <span class="store-chip store-g">G</span>
+          <div class="phone-screen-mini">Order Ready</div>
+          <span class="store-chip store-a"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2-QISM: THE HOME OF FRESH PRODUCTS -->
+  <section class="about-section" id="about">
+    <div class="container grid-2">
+      <div class="about-text">
+        <h2>The home of <br><span>fresh products</span></h2>
+        <p>We partner with trusted local suppliers to bring crisp produce, quality cuts, and flavorful dishes to your table every day.</p>
+        <a href="#menu" class="btn-teal">Learn about us</a>
+      </div>
+
+      <div class="about-visual">
+        <div class="watermark-word">Fresh</div>
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="Enjoying fresh meal" class="rounded-photo">
+          <div class="teal-icon-box">♡</div>
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=220&q=80" alt="Fresh bowl" class="inset-thumb">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-QISM: HOW IT WORKS -->
+  <section class="how-section">
+    <div class="container">
+      <h2 class="section-heading center-text">How it works.</h2>
+
+      <div class="steps-row">
+        <div class="step-item">
+          <div class="step-circle-wrap">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=280&q=80" alt="Adapt your menu items">
+            <span class="step-tag">Menu</span>
+          </div>
+          <h3>Adapt your menu items</h3>
+          <p>Pick your favorite combinations, customize sides, and tailor every order to your taste.</p>
+        </div>
+
+        <div class="step-connector"></div>
+
+        <div class="step-item">
+          <div class="step-circle-wrap">
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=280&q=80" alt="Accept online orders & takeout">
+            <span class="step-tag">App</span>
+          </div>
+          <h3>Accept online orders &amp; takeout</h3>
+          <p>Place orders online in seconds or schedule an easy pickup from the counter.</p>
+        </div>
+
+        <div class="step-connector"></div>
+
+        <div class="step-item">
+          <div class="step-circle-wrap">
+            <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=280&q=80" alt="Manage delivery or takeout">
+            <span class="step-tag">Go</span>
+          </div>
+          <h3>Manage delivery or takeout</h3>
+          <p>Follow your delivery progress and receive hot food right when you need it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-QISM: BROWSE OUR MENU -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="menu-top center-text">
+        <h2 class="section-heading">Browse our menu</h2>
+        <p>Use our menu to place an order online, or <span>phone</span> our store to place a pickup order. Fast and fresh food.</p>
+
+        <div class="category-tabs" id="categoryTabs">
+          <button type="button" class="cat-btn active" data-cat="burgers">Burgers</button>
+          <button type="button" class="cat-btn" data-cat="sides">Sides</button>
+          <button type="button" class="cat-btn" data-cat="drinks">Drinks</button>
+        </div>
+      </div>
+
+      <div class="menu-cards-grid" id="menuCardsGrid"></div>
+
+      <div class="center-text mt-40">
+        <button type="button" class="btn-teal" id="fullMenuBtn">See Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-QISM: ORDER ONLINE WITH SIMPLE CHECKOUT -->
+  <section class="checkout-section">
+    <div class="container grid-2">
+      <div class="checkout-visual">
+        <div class="dots-pattern dots-left"></div>
+        <div class="mobile-device">
+          <div class="mobile-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=320&q=80" alt="Checkout item">
+            <h4>Quick Checkout</h4>
+            <p>Confirmed &amp; preparing now</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-text">
+        <h2>Order online with <br><span>our simple checkout.</span></h2>
+        <p>A clean, straightforward checkout flow makes ordering quick on any screen without extra steps.</p>
+        <a href="#faq" class="btn-teal">See our FAQ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6-QISM: CALL OUR STORE -->
+  <section class="store-section" id="call-store">
+    <div class="container grid-2">
+      <div class="store-text">
+        <h2>Call our store and <br><span>takeaway when it <br>suits you best.</span></h2>
+        <p>Prefer ordering by phone or picking up on your way past? Call our team directly and we will have it ready.</p>
+        <a href="tel:+612332333" class="btn-teal">Ph. +61 233 2333</a>
+      </div>
+
+      <div class="store-visual">
+        <div class="watermark-word">Store</div>
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Dining room" class="rounded-photo">
+          <div class="teal-icon-box">☎</div>
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=220&q=80" alt="Table spread" class="inset-thumb">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7-QISM: SUPPORT GOOD FOOD BANNER -->
+  <section class="promo-banner-section">
+    <div class="promo-banner-grid">
+      <div class="promo-left">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Sharing food">
+      </div>
+      <div class="promo-right">
+        <h2><span>Support</span> good food <br>and local business.</h2>
+        <a href="#menu" class="btn-outline-white">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8-QISM: FOOTER -->
+  <footer class="site-footer" id="faq">
+    <div class="container footer-top-grid">
+      <div class="footer-about">
+        <div class="brand-logo">
+          <span class="logo-mark">❖</span>
+        </div>
+        <p>Takeaway &amp; Delivery template <br>for small - medium businesses.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>COMPANY</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#menu">Order</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#call-store">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>TEMPLATE</h4>
+        <ul>
+          <li><a href="#about">Style Guide</a></li>
+          <li><a href="#about">Changelog</a></li>
+          <li><a href="#about">Licence</a></li>
+          <li><a href="#about">Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>FLOWBASE</h4>
+        <ul>
+          <li><a href="#menu">More Cloneables</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom-bar">
+      <p>Built by <a href="#">Flowbase</a> · Powered by <a href="#">Webflow</a></p>
+      <div class="social-circles">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-msg" id="toastMsg">Added to cart</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
